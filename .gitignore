@@ -218,3 +218,30 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment Variables
+.env
+
+# Generated Outputs
+outputs/
+
+# Raw and External Data
+data/raw/*
+data/external/*
+
+# Keep folder structure
+!data/raw/.gitkeep
+!data/external/.gitkeep
