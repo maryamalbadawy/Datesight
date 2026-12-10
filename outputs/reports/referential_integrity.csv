@@ -1,0 +1,7 @@
+﻿table,column,missing_keys,invalid_keys,invalid_examples,status
+fact_trade,Exporter_Key,0,0,,PASS
+fact_trade,Importer_Key,0,0,,PASS
+fact_trade,Year_Key,0,0,,PASS
+fact_trade,Source_Key,0,0,,PASS
+fact_exporter_year,Exporter_Key,0,0,,PASS
+fact_exporter_year,Year_Key,0,0,,PASS

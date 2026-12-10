@@ -1,0 +1,11 @@
+﻿sheet_name,row_count,column_count,missing_values,duplicate_rows,memory_usage_mb
+README_Model,22,1,4,3,0.004
+Color_Key,10,3,16,1,0.002
+DQ_Summary,19,4,22,1,0.004
+Cleaning_Log,141,14,233,0,0.078
+Cleaning_Methods,7,5,0,0,0.003
+fact_trade,20792,13,81440,0,7.752
+fact_exporter_year,1043,13,1,0,0.359
+dim_country,231,5,0,0,0.059
+dim_year,10,3,1,0,0.001
+dim_source,7,5,0,0,0.002

@@ -1,0 +1,255 @@
+﻿Trade_ID,Year_Key,Exporter_Name,Importer_Name,Aggregate_Role,Source_Name,Value_kUSD,Quantity_t,Is_Estimate
+16089,2016,"Other Asia, nes",Australia,Exporter,UN Comtrade,1.583,0.125,No
+16090,2016,"Other Asia, nes",Bangladesh,Exporter,UN Comtrade,0.031,0.01,No
+16091,2016,"Other Asia, nes",Brunei Darussalam,Exporter,UN Comtrade,1.086,0.18,No
+16092,2016,"Other Asia, nes",Canada,Exporter,UN Comtrade,1.397,0.053,No
+16093,2016,"Other Asia, nes",China,Exporter,UN Comtrade,9.436,0.87,No
+16094,2016,"Other Asia, nes","China, Hong Kong SAR",Exporter,UN Comtrade,3.911,1.419,No
+16095,2016,"Other Asia, nes",Japan,Exporter,UN Comtrade,0.776,0.019,No
+16096,2016,"Other Asia, nes",Malaysia,Exporter,UN Comtrade,4.253,1.446,No
+16097,2016,"Other Asia, nes",Singapore,Exporter,UN Comtrade,0.217,0.02,No
+16098,2016,"Other Asia, nes",USA,Exporter,UN Comtrade,2.142,0.131,No
+16099,2016,"Other Asia, nes",South Africa,Exporter,UN Comtrade,0.186,0.05,No
+16100,2017,"Other Asia, nes",Australia,Exporter,UN Comtrade,0.132,0.02,No
+16101,2017,"Other Asia, nes",Canada,Exporter,UN Comtrade,5.92,0.314,No
+16102,2017,"Other Asia, nes",China,Exporter,UN Comtrade,22.397,1.866,No
+16103,2017,"Other Asia, nes","China, Hong Kong SAR",Exporter,UN Comtrade,2.631,0.083,No
+16104,2017,"Other Asia, nes",Japan,Exporter,UN Comtrade,1.02,0.024,No
+16105,2017,"Other Asia, nes",Paraguay,Exporter,UN Comtrade,0.428,0.072,No
+16106,2017,"Other Asia, nes",Singapore,Exporter,UN Comtrade,0.954,0.134,No
+16107,2017,"Other Asia, nes",Uruguay,Exporter,UN Comtrade,0.493,0.055,No
+16108,2018,"Other Asia, nes",Australia,Exporter,UN Comtrade,0.497,0.08,No
+16109,2018,"Other Asia, nes",Canada,Exporter,UN Comtrade,2.719,0.3,No
+16110,2018,"Other Asia, nes","China, Hong Kong SAR",Exporter,UN Comtrade,7.327,0.377,No
+16111,2018,"Other Asia, nes",Singapore,Exporter,UN Comtrade,4.443,0.658,No
+16112,2019,"Other Asia, nes",Canada,Exporter,UN Comtrade,5.274,0.334,No
+16113,2019,"Other Asia, nes","China, Hong Kong SAR",Exporter,UN Comtrade,3.397,0.077,No
+16114,2019,"Other Asia, nes",Iran,Exporter,UN Comtrade,9.61,4.5,No
+16115,2019,"Other Asia, nes",Malaysia,Exporter,UN Comtrade,0.324,0.026,No
+16116,2020,"Other Asia, nes",Canada,Exporter,UN Comtrade,1.974,0.2,No
+16117,2020,"Other Asia, nes",China,Exporter,UN Comtrade,0.613,0.012,No
+16118,2020,"Other Asia, nes",Singapore,Exporter,UN Comtrade,1.906,0.138,No
+16119,2021,"Other Asia, nes",Australia,Exporter,UN Comtrade,0.394,0.06,No
+16120,2021,"Other Asia, nes",Canada,Exporter,UN Comtrade,3.044,0.144,No
+16121,2021,"Other Asia, nes","China, Hong Kong SAR",Exporter,UN Comtrade,4.189,0.166,No
+16122,2022,"Other Asia, nes",Canada,Exporter,UN Comtrade,0.202,0.03,No
+16123,2022,"Other Asia, nes","China, Hong Kong SAR",Exporter,UN Comtrade,1.949,0.36,No
+16124,2022,"Other Asia, nes",Singapore,Exporter,UN Comtrade,0.672,0.044,No
+90,2016,United Arab Emirates,"Other Asia, nes",Importer,UN Comtrade,44.12,21.925,No
+217,2017,United Arab Emirates,"Other Asia, nes",Importer,UN Comtrade,63.915,28.136,No
+335,2018,United Arab Emirates,"Other Asia, nes",Importer,UN Comtrade,44.323,22.155,No
+453,2019,United Arab Emirates,"Other Asia, nes",Importer,UN Comtrade,100.451,27.458,No
+573,2020,United Arab Emirates,"Other Asia, nes",Importer,UN Comtrade,51.603,23.1,No
+701,2021,United Arab Emirates,"Other Asia, nes",Importer,UN Comtrade,14.541,5.373,No
+838,2022,United Arab Emirates,"Other Asia, nes",Importer,UN Comtrade,50.914,14.41,No
+964,2023,United Arab Emirates,"Other Asia, nes",Importer,UN Comtrade,22.123,6.9,No
+1080,2024,United Arab Emirates,"Other Asia, nes",Importer,"Trade Map (gap-fill, value only)",56.0,58.256,No
+1185,2025,United Arab Emirates,"Other Asia, nes",Importer,Trade Map (gap-fill),87.0,25.0,No
+1270,2019,Australia,"Other Asia, nes",Importer,UN Comtrade,0.515,0.049,No
+1318,2022,Australia,"Other Asia, nes",Importer,UN Comtrade,0.416,0.04,No
+1341,2023,Australia,"Other Asia, nes",Importer,UN Comtrade,0.547,0.1,No
+1734,2019,Azerbaijan,"Areas, nes",Importer,UN Comtrade,28.418,2.207,No
+1737,2020,Azerbaijan,"Areas, nes",Importer,UN Comtrade,3.365,0.227,No
+1751,2024,Azerbaijan,"Areas, nes",Importer,UN Comtrade,16.471,1.17274769347824,No
+2117,2025,Belgium,"Areas, nes",Importer,UN Comtrade,15.588,3.744,No
+2203,2021,Bulgaria,"Areas, nes",Importer,UN Comtrade,18.402,2.31,No
+2242,2022,Bulgaria,"Areas, nes",Importer,UN Comtrade,73.273,10.245,No
+2326,2024,Bulgaria,"Areas, nes",Importer,UN Comtrade,0.013,0.002,No
+2439,2023,Bahrain,"Areas, nes",Importer,UN Comtrade,0.06,0.013,No
+2451,2024,Bahrain,"Areas, nes",Importer,UN Comtrade,0.799,0.167,No
+2809,2016,Canada,"Other Asia, nes",Importer,UN Comtrade,0.04,0.028,No
+2823,2017,Canada,"Other Asia, nes",Importer,UN Comtrade,7.893,5.462,No
+2838,2018,Canada,"Other Asia, nes",Importer,UN Comtrade,1.947,1.345,No
+2850,2019,Canada,"Other Asia, nes",Importer,UN Comtrade,3.781,2.675,No
+2860,2020,Canada,"Other Asia, nes",Importer,UN Comtrade,3.79,2.711,No
+3026,2018,Côte d'Ivoire,"Areas, nes",Importer,UN Comtrade,0.023,0.005,No
+3029,2019,Côte d'Ivoire,"Areas, nes",Importer,UN Comtrade,0.029,0.015,No
+3030,2022,Côte d'Ivoire,"Areas, nes",Importer,UN Comtrade,0.008,0.005,No
+3078,2023,Cabo Verde,"Areas, nes",Importer,UN Comtrade,0.265,0.062,No
+3382,2016,Germany,"Other Asia, nes",Importer,UN Comtrade,19.781,3.469,No
+3449,2017,Germany,"Other Asia, nes",Importer,UN Comtrade,23.227,3.694,No
+3515,2018,Germany,"Other Asia, nes",Importer,UN Comtrade,20.464,2.969,No
+3583,2019,Germany,"Other Asia, nes",Importer,UN Comtrade,12.758,1.942,No
+3652,2020,Germany,"Other Asia, nes",Importer,UN Comtrade,15.396,2.341,No
+3714,2021,Germany,"Other Asia, nes",Importer,UN Comtrade,17.665,2.569,No
+3776,2022,Germany,"Other Asia, nes",Importer,UN Comtrade,18.31,2.709,No
+3834,2023,Germany,"Other Asia, nes",Importer,UN Comtrade,15.007,2.108,No
+3896,2024,Germany,"Other Asia, nes",Importer,UN Comtrade,16.167,2.337,No
+3950,2025,Germany,"Other Asia, nes",Importer,UN Comtrade,20.408,2.598,No
+4229,2016,Dominican Rep.,"Areas, nes",Importer,UN Comtrade,0.266,0.066,No
+4233,2017,Dominican Rep.,"Areas, nes",Importer,UN Comtrade,0.385,0.135,No
+4238,2022,Dominican Rep.,"Areas, nes",Importer,UN Comtrade,0.053,0.004,No
+4242,2023,Dominican Rep.,"Areas, nes",Importer,UN Comtrade,0.025,0.002,No
+5097,2017,Egypt,"Other Asia, nes",Importer,UN Comtrade,49.573,20.337,No
+5478,2023,Egypt,"Other Asia, nes",Importer,UN Comtrade,8.0,2.09,No
+5500,2023,Egypt,"Areas, nes",Importer,UN Comtrade,0.8,0.209,No
+5565,2024,Egypt,"Other Asia, nes",Importer,UN Comtrade,20.8,4.442,No
+5659,2025,Egypt,"Other Asia, nes",Importer,UN Comtrade,25.14,6.747,No
+5724,2016,Spain,"Areas, nes",Importer,UN Comtrade,0.023,0.002,No
+5771,2017,Spain,"Areas, nes",Importer,UN Comtrade,0.067,0.004,No
+5811,2018,Spain,"Other Asia, nes",Importer,UN Comtrade,0.179,0.017,No
+6311,2020,Fiji,"Areas, nes",Importer,UN Comtrade,0.023,0.002,No
+6325,2023,Fiji,"Areas, nes",Importer,UN Comtrade,0.525,0.01,No
+6333,2024,Fiji,"Areas, nes",Importer,UN Comtrade,0.007,0.046,No
+6659,2020,France,"Areas, nes",Importer,UN Comtrade,0.079,0.015,No
+7267,2022,United Kingdom,"Areas, nes",Importer,UN Comtrade,244.781,60.921,No
+7295,2023,United Kingdom,"Areas, nes",Importer,UN Comtrade,194.1,41.896,No
+7329,2024,United Kingdom,"Areas, nes",Importer,UN Comtrade,240.121,45.497,No
+7360,2025,United Kingdom,"Areas, nes",Importer,UN Comtrade,372.313,55.207,No
+7653,2016,"China, Hong Kong SAR","Other Asia, nes",Importer,UN Comtrade,43.924,34.898,No
+7670,2017,"China, Hong Kong SAR","Other Asia, nes",Importer,UN Comtrade,112.449,64.846,No
+7686,2018,"China, Hong Kong SAR","Other Asia, nes",Importer,UN Comtrade,164.618,97.103,No
+7703,2019,"China, Hong Kong SAR","Other Asia, nes",Importer,UN Comtrade,65.723,41.6,No
+7719,2020,"China, Hong Kong SAR","Other Asia, nes",Importer,UN Comtrade,21.394,13.4,No
+7733,2021,"China, Hong Kong SAR","Other Asia, nes",Importer,UN Comtrade,0.193,0.375,No
+8020,2017,Indonesia,"Other Asia, nes",Importer,UN Comtrade,0.128,0.2,No
+8023,2018,Indonesia,"Other Asia, nes",Importer,UN Comtrade,0.48,0.96,No
+8027,2019,Indonesia,"Other Asia, nes",Importer,UN Comtrade,3.721,7.433,No
+8032,2020,Indonesia,"Other Asia, nes",Importer,UN Comtrade,31.411,28.46,No
+8038,2021,Indonesia,"Other Asia, nes",Importer,UN Comtrade,20.168,8.688,No
+8044,2022,Indonesia,"Other Asia, nes",Importer,UN Comtrade,6.829,3.042,No
+8053,2023,Indonesia,"Other Asia, nes",Importer,UN Comtrade,9.505,3.883,No
+8062,2024,Indonesia,"Other Asia, nes",Importer,UN Comtrade,18.61,8.02,No
+8069,2025,Indonesia,"Other Asia, nes",Importer,UN Comtrade,31.094,14.811,No
+8271,2019,India,"Other Asia, nes",Importer,UN Comtrade,0.139,0.07,No
+8513,2023,India,"Other Asia, nes",Importer,UN Comtrade,0.114,0.024,No
+8577,2024,India,"Other Asia, nes",Importer,UN Comtrade,0.43,0.108,No
+8592,2024,India,"Areas, nes",Importer,UN Comtrade,0.281,1.038,No
+8686,2021,Ireland,"Areas, nes",Importer,UN Comtrade,0.032,0.004,No
+8778,2016,Iran,"Other Asia, nes",Importer,UN Comtrade,286.666,187.12,No
+8797,2016,Iran,"Areas, nes",Importer,UN Comtrade,21.892,21.463,No
+8864,2017,Iran,"Other Asia, nes",Importer,UN Comtrade,651.393,306.39,No
+8882,2017,Iran,"Areas, nes",Importer,UN Comtrade,15.653,27.088,No
+8944,2018,Iran,"Other Asia, nes",Importer,UN Comtrade,739.947,249.624,No
+9023,2019,Iran,"Other Asia, nes",Importer,UN Comtrade,296.31,116.2,No
+9038,2019,Iran,"Areas, nes",Importer,UN Comtrade,87.5,50.0,No
+9106,2020,Iran,"Other Asia, nes",Importer,UN Comtrade,402.584,125.32,No
+9122,2020,Iran,"Areas, nes",Importer,UN Comtrade,1512.827,1425.987,No
+9190,2021,Iran,"Other Asia, nes",Importer,UN Comtrade,349.574,109.327,No
+9207,2021,Iran,"Areas, nes",Importer,UN Comtrade,1779.367,1677.444,No
+9274,2022,Iran,"Other Asia, nes",Importer,UN Comtrade,237.034,81.102,No
+9289,2022,Iran,"Areas, nes",Importer,UN Comtrade,1737.808,1601.664,No
+9357,2023,Iran,"Other Asia, nes",Importer,UN Comtrade,611.139,191.1,No
+9372,2023,Iran,"Areas, nes",Importer,UN Comtrade,2018.308,1385.368,No
+9451,2024,Iran,"Other Asia, nes",Importer,Estimate (partner split of found total),463.009,698.846,Yes
+9471,2024,Iran,"Areas, nes",Importer,Estimate (partner split of found total),607.964,917.636,Yes
+9536,2025,Iran,"Other Asia, nes",Importer,Trade Map (gap-fill),491.0,110.0,No
+9745,2016,Israel,"Other Asia, nes",Importer,UN Comtrade,1.0,0.473,No
+9880,2019,Israel,"Other Asia, nes",Importer,UN Comtrade,1.0,0.274,No
+9980,2021,Israel,"Other Asia, nes",Importer,UN Comtrade,6.0,2.071,No
+10031,2022,Israel,"Other Asia, nes",Importer,UN Comtrade,321.0,83.196,No
+10384,2021,Italy,"Areas, nes",Importer,UN Comtrade,2.225,0.22,No
+10498,2024,Italy,"Areas, nes",Importer,UN Comtrade,1.302,0.128,No
+10850,2022,Jordan,"Areas, nes",Importer,UN Comtrade,35.25,9.136,No
+10955,2024,Jordan,"Areas, nes",Importer,UN Comtrade,6.47,1.8,No
+11039,2023,Japan,"Other Asia, nes",Importer,UN Comtrade,2.428,0.27,No
+11099,2017,Kenya,"Areas, nes",Importer,UN Comtrade,0.011,0.01,No
+11172,2025,Kyrgyzstan,"Areas, nes",Importer,UN Comtrade,0.23,0.045,No
+11403,2016,Lebanon,"Areas, nes",Importer,UN Comtrade,0.236,0.18,No
+11662,2021,Lebanon,"Areas, nes",Importer,UN Comtrade,0.152,0.015,No
+11759,2023,Lebanon,"Areas, nes",Importer,UN Comtrade,0.02,0.004,No
+12373,2017,Morocco,"Areas, nes",Importer,UN Comtrade,17.114,0.377,No
+12391,2018,Morocco,"Areas, nes",Importer,UN Comtrade,7.135,0.156,No
+12412,2019,Morocco,"Areas, nes",Importer,UN Comtrade,38.776,0.731,No
+12431,2020,Morocco,"Areas, nes",Importer,UN Comtrade,4.498,0.08,No
+12451,2021,Morocco,"Areas, nes",Importer,UN Comtrade,19.985,0.374,No
+12469,2022,Morocco,"Areas, nes",Importer,UN Comtrade,76.86,1.376,No
+12501,2023,Morocco,"Areas, nes",Importer,UN Comtrade,194.792,3.322,No
+12522,2024,Morocco,"Areas, nes",Importer,UN Comtrade,208.182,3.612,No
+12548,2025,Morocco,"Areas, nes",Importer,UN Comtrade,325.127,6.705,No
+12607,2022,North Macedonia,"Areas, nes",Importer,UN Comtrade,0.075,0.033,No
+12680,2016,Montenegro,"Areas, nes",Importer,UN Comtrade,0.001,0.001,No
+12723,2016,Malaysia,"Other Asia, nes",Importer,UN Comtrade,2.294,0.397,No
+12735,2017,Malaysia,"Other Asia, nes",Importer,UN Comtrade,37.966,3.999,No
+12747,2018,Malaysia,"Other Asia, nes",Importer,UN Comtrade,8.658,0.715,No
+12758,2019,Malaysia,"Other Asia, nes",Importer,UN Comtrade,3.137,0.264,No
+12768,2020,Malaysia,"Other Asia, nes",Importer,UN Comtrade,0.603,0.058,No
+12809,2023,Malaysia,"Other Asia, nes",Importer,UN Comtrade,64.243,24.652,No
+12827,2024,Malaysia,"Other Asia, nes",Importer,UN Comtrade,50.257,23.0,No
+12848,2025,Malaysia,"Other Asia, nes",Importer,UN Comtrade,20.835,2.318,No
+13253,2017,Netherlands,"Other Asia, nes",Importer,UN Comtrade,0.062,0.02,No
+13412,2019,Netherlands,"Areas, nes",Importer,UN Comtrade,1.329,0.4,No
+13499,2020,Netherlands,"Areas, nes",Importer,UN Comtrade,0.54,0.111,No
+13577,2021,Netherlands,"Areas, nes",Importer,UN Comtrade,1.185,0.256,No
+13640,2022,Netherlands,"Other Asia, nes",Importer,UN Comtrade,2.469,0.35,No
+13744,2023,Netherlands,"Areas, nes",Importer,UN Comtrade,0.235,0.063,No
+13841,2024,Netherlands,"Areas, nes",Importer,UN Comtrade,34.165,9.846,No
+13937,2025,Netherlands,"Areas, nes",Importer,UN Comtrade,25.089,7.115,No
+14062,2022,New Zealand,"Other Asia, nes",Importer,UN Comtrade,1.19,0.015,No
+14144,2016,Oman,"Areas, nes",Importer,UN Comtrade,131.821,49.914,No
+14588,2020,Pakistan,"Other Asia, nes",Importer,UN Comtrade,0.907,0.888,No
+14925,2022,Peru,"Areas, nes",Importer,UN Comtrade,0.146,0.03,No
+15002,2016,Poland,"Areas, nes",Importer,UN Comtrade,0.032,0.007,No
+15033,2017,Poland,"Areas, nes",Importer,UN Comtrade,0.167,0.013,No
+15073,2018,Poland,"Areas, nes",Importer,UN Comtrade,0.188,0.017,No
+15102,2019,Poland,"Other Asia, nes",Importer,UN Comtrade,0.066,0.021,No
+15110,2019,Poland,"Areas, nes",Importer,UN Comtrade,0.03,0.01,No
+15149,2020,Poland,"Areas, nes",Importer,UN Comtrade,0.003,0.001,No
+15224,2022,Poland,"Other Asia, nes",Importer,UN Comtrade,3.335,3.0,No
+15995,2017,Russian Federation,"Areas, nes",Importer,UN Comtrade,0.071,0.03,No
+16003,2018,Russian Federation,"Areas, nes",Importer,UN Comtrade,0.17,0.013,No
+16010,2019,Russian Federation,"Areas, nes",Importer,UN Comtrade,3.17,0.254,No
+16022,2020,Russian Federation,"Areas, nes",Importer,UN Comtrade,2.161,0.606,No
+16036,2021,Russian Federation,"Areas, nes",Importer,UN Comtrade,6.347,3.137,No
+16047,2022,Russian Federation,"Areas, nes",Importer,Estimate (Weighted historical average),4.026,4.676,Yes
+16058,2023,Russian Federation,"Areas, nes",Importer,Estimate (Weighted historical average),4.026,4.676,Yes
+16069,2024,Russian Federation,"Areas, nes",Importer,Estimate (Weighted historical average),4.026,4.676,Yes
+16080,2025,Russian Federation,"Areas, nes",Importer,Estimate (Weighted historical average),4.026,4.676,Yes
+16352,2018,Saudi Arabia,"Other Asia, nes",Importer,UN Comtrade,0.267,0.069,No
+16459,2019,Saudi Arabia,"Other Asia, nes",Importer,UN Comtrade,19.513,5.763,No
+16564,2020,Saudi Arabia,"Other Asia, nes",Importer,UN Comtrade,33.567,10.425,No
+16673,2021,Saudi Arabia,"Other Asia, nes",Importer,UN Comtrade,21.87,4.1,No
+16904,2023,Saudi Arabia,"Other Asia, nes",Importer,UN Comtrade,2.541,0.664,No
+17029,2024,Saudi Arabia,"Other Asia, nes",Importer,UN Comtrade,0.627,0.106,No
+17157,2025,Saudi Arabia,"Other Asia, nes",Importer,UN Comtrade,49.848,15.845,No
+17344,2021,Singapore,"Other Asia, nes",Importer,UN Comtrade,0.402,0.1,No
+17376,2023,Singapore,"Other Asia, nes",Importer,UN Comtrade,0.086,0.02,No
+17392,2024,Singapore,"Other Asia, nes",Importer,UN Comtrade,0.087,0.02,No
+18048,2023,Trinidad and Tobago,"Areas, nes",Importer,UN Comtrade,0.095,0.004,No
+18054,2024,Trinidad and Tobago,"Areas, nes",Importer,UN Comtrade,0.187,0.031,No
+18126,2016,Tunisia,"Other Asia, nes",Importer,UN Comtrade,9.141,3.072,No
+18146,2016,Tunisia,"Areas, nes",Importer,UN Comtrade,3849.812,2064.978,No
+18228,2017,Tunisia,"Areas, nes",Importer,UN Comtrade,2139.421,973.751,No
+18299,2018,Tunisia,"Other Asia, nes",Importer,UN Comtrade,1.76,0.448,No
+18316,2018,Tunisia,"Areas, nes",Importer,UN Comtrade,3006.43,1350.802,No
+18380,2019,Tunisia,"Other Asia, nes",Importer,UN Comtrade,1.154,0.204,No
+18395,2019,Tunisia,"Areas, nes",Importer,UN Comtrade,2863.375,1146.924,No
+18475,2020,Tunisia,"Areas, nes",Importer,UN Comtrade,3369.21,1433.809,No
+18557,2021,Tunisia,"Areas, nes",Importer,UN Comtrade,2604.737,1278.054,No
+18631,2022,Tunisia,"Other Asia, nes",Importer,UN Comtrade,1.535,0.216,No
+18649,2022,Tunisia,"Areas, nes",Importer,UN Comtrade,2067.121,1239.003,No
+18724,2023,Tunisia,"Other Asia, nes",Importer,UN Comtrade,1.487,0.3,No
+18741,2023,Tunisia,"Areas, nes",Importer,UN Comtrade,2826.582,1299.45,No
+18821,2024,Tunisia,"Other Asia, nes",Importer,UN Comtrade,28.509,9.05,No
+18838,2024,Tunisia,"Areas, nes",Importer,UN Comtrade,2274.039,721.917,No
+18918,2025,Tunisia,"Other Asia, nes",Importer,Trade Map (gap-fill),70.0,15.0,No
+18966,2016,Türkiye,"Other Asia, nes",Importer,UN Comtrade,12.42,1.534,No
+19011,2017,Türkiye,"Other Asia, nes",Importer,UN Comtrade,11.922,2.728,No
+19063,2018,Türkiye,"Other Asia, nes",Importer,UN Comtrade,34.958,5.139,No
+19075,2018,Türkiye,"Areas, nes",Importer,UN Comtrade,22.725,3.0,No
+19125,2019,Türkiye,"Other Asia, nes",Importer,UN Comtrade,11.899,1.261,No
+19139,2019,Türkiye,"Areas, nes",Importer,UN Comtrade,80.416,12.25,No
+19204,2020,Türkiye,"Other Asia, nes",Importer,UN Comtrade,4.179,0.648,No
+19217,2020,Türkiye,"Areas, nes",Importer,UN Comtrade,73.0,10.0,No
+19290,2021,Türkiye,"Other Asia, nes",Importer,UN Comtrade,3.775,0.486,No
+19305,2021,Türkiye,"Areas, nes",Importer,UN Comtrade,178.894,85.03,No
+19405,2022,Türkiye,"Areas, nes",Importer,UN Comtrade,118.015,22.018,No
+19484,2023,Türkiye,"Other Asia, nes",Importer,UN Comtrade,3.168,0.475,No
+19503,2023,Türkiye,"Areas, nes",Importer,UN Comtrade,96.319,19.344,No
+19602,2024,Türkiye,"Areas, nes",Importer,UN Comtrade,137.724,24.0,No
+19695,2025,Türkiye,"Other Asia, nes",Importer,UN Comtrade,6.176,2.287,No
+19717,2025,Türkiye,"Areas, nes",Importer,UN Comtrade,192.352,32.6,No
+19774,2020,Ukraine,"Other Asia, nes",Importer,UN Comtrade,0.007,0.001,No
+19790,2021,Ukraine,"Other Asia, nes",Importer,UN Comtrade,0.016,0.005,No
+19857,2016,USA,"Other Asia, nes",Importer,UN Comtrade,121.5,25.057,No
+19911,2017,USA,"Other Asia, nes",Importer,UN Comtrade,115.706,31.463,No
+19961,2018,USA,"Other Asia, nes",Importer,UN Comtrade,196.034,38.317,No
+20008,2019,USA,"Other Asia, nes",Importer,UN Comtrade,81.126,16.374,No
+20056,2020,USA,"Other Asia, nes",Importer,UN Comtrade,94.937,19.088,No
+20102,2021,USA,"Other Asia, nes",Importer,UN Comtrade,42.527,8.661,No
+20147,2022,USA,"Other Asia, nes",Importer,UN Comtrade,78.841,10.58,No
+20192,2023,USA,"Other Asia, nes",Importer,UN Comtrade,42.253,7.087,No
+20242,2024,USA,"Other Asia, nes",Importer,UN Comtrade,63.168,11.069,No
+20292,2025,USA,"Other Asia, nes",Importer,UN Comtrade,78.053,17.275,No
+20453,2018,South Africa,"Areas, nes",Importer,UN Comtrade,0.124,0.009,No
+20729,2024,South Africa,"Other Asia, nes",Importer,UN Comtrade,153.455,129.541,No

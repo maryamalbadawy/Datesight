@@ -1,0 +1,3 @@
+﻿Target,Selected_Model,Selection_Criterion,Test_Observations,MAE,RMSE,sMAPE_Pct,Sensitivity_2026_Pct,Sensitivity_2027_Pct,Stability_2026,Stability_2027
+Export_Value,Drift,Lowest RMSE,5,16222.216692619044,18528.627886724662,18.94055364600812,30.446699163707834,31.418675659524826,High Sensitivity,High Sensitivity
+Export_Quantity,Holt Damped Trend,Lowest RMSE,5,6516.524854364352,7868.104167607939,29.806500903127287,18.845903457329868,22.88775672730129,Moderate Sensitivity,Moderate Sensitivity

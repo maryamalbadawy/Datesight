@@ -235,13 +235,6 @@ venv/
 # Environment Variables
 .env
 
-# Generated Outputs
-outputs/
-
-# Raw and External Data
-data/raw/*
-data/external/*
-
 # Keep folder structure
 !data/raw/.gitkeep
 !data/external/.gitkeep

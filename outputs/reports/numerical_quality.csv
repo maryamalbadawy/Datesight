@@ -1,0 +1,9 @@
+﻿table,column,missing,negative_values,zero_values,minimum,maximum,mean
+fact_trade,Value_kUSD,0,0,2,0.0,165886.0,1006.7432
+fact_trade,Quantity_t,0,0,2,0.0,186939.0,644.2714
+fact_trade,Quantity_t_Raw,21,0,22,0.0,186939.0,650.3457
+fact_exporter_year,Total_Value_kUSD,0,0,0,0.001,524160.056,20069.2228
+fact_exporter_year,Total_Quantity_Raw_t,0,0,1,0.0,428693.308,12981.3911
+fact_exporter_year,Total_Quantity_Clean_t,0,0,0,0.001,413727.52500000014,12843.424
+fact_exporter_year,Partners_Count,0,0,0,1.0,139.0,19.9348
+fact_exporter_year,Value_Coverage,0,0,0,0.992619926199262,1.008,1.0

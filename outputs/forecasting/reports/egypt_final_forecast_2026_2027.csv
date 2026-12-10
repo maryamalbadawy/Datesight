@@ -1,0 +1,5 @@
+﻿Country,Target,Metric,Unit,Year_Key,Forecast,Model,Training_Start_Year,Training_End_Year,Training_Observations,MAE,RMSE,sMAPE_Pct,Record_Type,Scenario
+Egypt,Export_Quantity,Export Quantity,Ton,2026,30252.907693025765,Holt Damped Trend,2016,2025,10,6516.524854364352,7868.104167607939,29.806500903127287,Forecast,Base
+Egypt,Export_Quantity,Export Quantity,Ton,2027,32272.477690941665,Holt Damped Trend,2016,2025,10,6516.524854364352,7868.104167607939,29.806500903127287,Forecast,Base
+Egypt,Export_Value,Export Value,kUSD,2026,158647.59699999998,Drift,2016,2025,10,16222.216692619044,18528.627886724662,18.94055364600812,Forecast,Base
+Egypt,Export_Value,Export Value,kUSD,2027,170373.685,Drift,2016,2025,10,16222.216692619044,18528.627886724662,18.94055364600812,Forecast,Base

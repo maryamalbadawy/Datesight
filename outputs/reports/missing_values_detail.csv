@@ -1,0 +1,67 @@
+﻿sheet,column,total_rows,missing_count,missing_percentage,data_type
+Cleaning_Log,Price_Before_USD_t,141,80,56.74,float64
+Cleaning_Log,Price_After_USD_t,141,39,27.66,float64
+Cleaning_Log,Importer_Key,141,37,26.24,str
+Cleaning_Log,Trade_ID,141,36,25.53,object
+Cleaning_Log,Qty_Before_t,141,23,16.31,float64
+Cleaning_Log,Scope,141,2,1.42,str
+Cleaning_Log,Year_Key,141,2,1.42,float64
+Cleaning_Log,Exporter_Key,141,2,1.42,str
+Cleaning_Log,Action,141,2,1.42,str
+Cleaning_Log,Reason,141,2,1.42,str
+Cleaning_Log,Method,141,2,1.42,str
+Cleaning_Log,Confidence,141,2,1.42,str
+Cleaning_Log,Value_kUSD,141,2,1.42,float64
+Cleaning_Log,Qty_After_t,141,2,1.42,float64
+Cleaning_Methods,Method,7,0,0.0,str
+Cleaning_Methods,تقييمك لاستخدامها في مشروعكم,7,0,0.0,str
+Cleaning_Methods,Status in this cleaning,7,0,0.0,str
+Cleaning_Methods,How it was applied,7,0,0.0,str
+Cleaning_Methods,Rows in Cleaning_Log,7,0,0.0,int64
+Color_Key,مفتاح الألوان / Color key,10,6,60.0,str
+Color_Key,Unnamed: 1,10,5,50.0,str
+Color_Key,Unnamed: 2,10,5,50.0,object
+DQ_Summary,Unnamed: 3,19,13,68.42,object
+DQ_Summary,Unnamed: 2,19,4,21.05,object
+DQ_Summary,Unnamed: 1,19,3,15.79,object
+DQ_Summary,Data-quality checks | فحوصات جودة الداتا,19,2,10.53,str
+README_Model,DateSight - Star schema (CLEANED) | نموذج الفاكت والديمنشن بعد التنضيف,22,4,18.18,str
+dim_country,Country_Key,231,0,0.0,str
+dim_country,Country_Name,231,0,0.0,str
+dim_country,Is_Aggregate,231,0,0.0,str
+dim_country,Is_Exporter,231,0,0.0,str
+dim_country,Is_Importer,231,0,0.0,str
+dim_source,Source_Key,7,0,0.0,str
+dim_source,Source_Name,7,0,0.0,str
+dim_source,Data_Status,7,0,0.0,str
+dim_source,Is_Estimate,7,0,0.0,str
+dim_source,Method_Description,7,0,0.0,str
+dim_year,Prev_Year,10,1,10.0,float64
+dim_year,Year_Key,10,0,0.0,int64
+dim_year,Is_Latest_Year,10,0,0.0,str
+fact_exporter_year,Qty_Change_vs_Raw,1043,1,0.1,float64
+fact_exporter_year,ExpYear_Key,1043,0,0.0,str
+fact_exporter_year,Exporter_Key,1043,0,0.0,str
+fact_exporter_year,Year_Key,1043,0,0.0,int64
+fact_exporter_year,Total_Value_kUSD,1043,0,0.0,float64
+fact_exporter_year,Total_Quantity_Raw_t,1043,0,0.0,float64
+fact_exporter_year,Partners_Count,1043,0,0.0,int64
+fact_exporter_year,Partners_Value_kUSD,1043,0,0.0,float64
+fact_exporter_year,Value_Coverage,1043,0,0.0,float64
+fact_exporter_year,Coverage_Check,1043,0,0.0,str
+fact_exporter_year,Total_Quantity_Clean_t,1043,0,0.0,float64
+fact_exporter_year,Total_Method,1043,0,0.0,str
+fact_exporter_year,Confidence,1043,0,0.0,str
+fact_trade,Clean_Action,20792,20688,99.5,str
+fact_trade,Clean_Method,20792,20688,99.5,str
+fact_trade,Clean_Confidence,20792,20688,99.5,str
+fact_trade,Note,20792,19355,93.09,str
+fact_trade,Quantity_t_Raw,20792,21,0.1,float64
+fact_trade,Trade_ID,20792,0,0.0,int64
+fact_trade,Year_Key,20792,0,0.0,int64
+fact_trade,Exporter_Key,20792,0,0.0,str
+fact_trade,Importer_Key,20792,0,0.0,str
+fact_trade,Source_Key,20792,0,0.0,str
+fact_trade,Value_kUSD,20792,0,0.0,float64
+fact_trade,Quantity_t,20792,0,0.0,float64
+fact_trade,Price_Check,20792,0,0.0,str

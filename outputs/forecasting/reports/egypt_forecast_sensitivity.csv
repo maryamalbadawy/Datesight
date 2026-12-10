@@ -1,0 +1,33 @@
+﻿Target,Scenario,Training_Through_Year,Model,Forecast_Year,Forecast
+Export_Value,With_2025,2025,Naive,2026,146921.509
+Export_Value,With_2025,2025,Naive,2027,146921.509
+Export_Value,With_2025,2025,Drift,2026,158647.59699999998
+Export_Value,With_2025,2025,Drift,2027,170373.685
+Export_Value,With_2025,2025,Linear Trend,2026,125431.04046666663
+Export_Value,With_2025,2025,Linear Trend,2027,135935.02107878783
+Export_Value,With_2025,2025,Holt Damped Trend,2026,172716.84342075116
+Export_Value,With_2025,2025,Holt Damped Trend,2027,204099.36272455193
+Export_Value,Without_2025,2024,Naive,2026,105572.314
+Export_Value,Without_2025,2024,Naive,2027,105572.314
+Export_Value,Without_2025,2024,Drift,2026,121618.71325
+Export_Value,Without_2025,2024,Drift,2027,129641.912875
+Export_Value,Without_2025,2024,Linear Trend,2026,105878.87709999998
+Export_Value,Without_2025,2024,Linear Trend,2027,113716.65361666665
+Export_Value,Without_2025,2024,Holt Damped Trend,2026,142292.2619490694
+Export_Value,Without_2025,2024,Holt Damped Trend,2027,160823.54510903973
+Export_Quantity,With_2025,2025,Naive,2026,39431.371999999996
+Export_Quantity,With_2025,2025,Naive,2027,39431.371999999996
+Export_Quantity,With_2025,2025,Drift,2026,42057.753222222214
+Export_Quantity,With_2025,2025,Drift,2027,44684.13444444444
+Export_Quantity,With_2025,2025,Linear Trend,2026,30459.299799999993
+Export_Quantity,With_2025,2025,Linear Trend,2027,32560.1147090909
+Export_Quantity,With_2025,2025,Holt Damped Trend,2026,30252.907693025765
+Export_Quantity,With_2025,2025,Holt Damped Trend,2027,32272.477690941665
+Export_Quantity,Without_2025,2024,Naive,2026,22546.147999999986
+Export_Quantity,Without_2025,2024,Naive,2027,22546.147999999986
+Export_Quantity,Without_2025,2024,Drift,2026,24234.199749999985
+Export_Quantity,Without_2025,2024,Drift,2027,25078.22562499998
+Export_Quantity,Without_2025,2024,Linear Trend,2026,23692.535455555546
+Export_Quantity,Without_2025,2024,Linear Trend,2027,24870.60977222221
+Export_Quantity,Without_2025,2024,Holt Damped Trend,2026,25455.574666810197
+Export_Quantity,Without_2025,2024,Holt Damped Trend,2027,26261.75182167018

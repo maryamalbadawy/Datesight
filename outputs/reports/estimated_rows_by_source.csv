@@ -1,0 +1,8 @@
+﻿Source_Key,Source_Name,Is_Estimate,Rows,Total_Value_kUSD,Total_Quantity_t
+S1,UN Comtrade,No,19225,18399632.067,11390623.471911032
+S2,Trade Map (gap-fill),No,366,979733.0,702217.3102650954
+S3,"Trade Map (gap-fill, value only)",No,167,422012.0,358719.82
+S4,Estimate (Weighted historical average),Yes,370,420813.779,166764.731
+S5,Estimate (Linear interpolation),Yes,323,267337.336,271509.001
+S6,Estimate (partner split of found total),Yes,260,348999.997,461443.363
+S7,Estimate (Historical growth rate),Yes,81,93677.178,44413.541

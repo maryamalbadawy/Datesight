@@ -1,0 +1,6 @@
+﻿table,key,missing_keys,duplicate_keys,unique_values,status
+dim_country,Country_Key,0,0,231,PASS
+dim_year,Year_Key,0,0,10,PASS
+dim_source,Source_Key,0,0,7,PASS
+fact_trade,Trade_ID,0,0,20792,PASS
+fact_exporter_year,ExpYear_Key,0,0,1043,PASS

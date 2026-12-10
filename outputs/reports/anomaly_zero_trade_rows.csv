@@ -1,0 +1,3 @@
+﻿Trade_ID,Year_Key,Exporter_Name,Importer_Name,Source_Name,Value_kUSD,Quantity_t,Quantity_t_Raw,Is_Estimate,Note
+8137,2017,India,Gambia,UN Comtrade,0.0,0.0,0.0,No,"Cleaned: raw qty 0.000 t rejected (Quantity = 0 while value > 0); re-estimated by Weighted Historical Average (same pair, nearest 3 years)."
+20421,2018,South Africa,Ethiopia,UN Comtrade,0.0,0.0,0.0,No,"Cleaned: raw qty 0.000 t rejected (Quantity = 0 while value > 0); re-estimated by Weighted Historical Average (same pair, nearest 3 years)."

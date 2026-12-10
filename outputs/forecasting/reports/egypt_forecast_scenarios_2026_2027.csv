@@ -1,0 +1,13 @@
+﻿Country,Target,Metric,Unit,Year_Key,Scenario,Forecast,Model,Scenario_Basis,Training_Through_Year
+Egypt,Export_Value,Export Value,kUSD,2026,Low,105572.314,Naive,Without_2025,2024
+Egypt,Export_Value,Export Value,kUSD,2026,Base,158647.597,Drift,Selected_Model_With_2025,2025
+Egypt,Export_Value,Export Value,kUSD,2026,High,172716.843,Holt Damped Trend,With_2025,2025
+Egypt,Export_Value,Export Value,kUSD,2027,Low,105572.314,Naive,Without_2025,2024
+Egypt,Export_Value,Export Value,kUSD,2027,Base,170373.685,Drift,Selected_Model_With_2025,2025
+Egypt,Export_Value,Export Value,kUSD,2027,High,204099.363,Holt Damped Trend,With_2025,2025
+Egypt,Export_Quantity,Export Quantity,Ton,2026,Low,22546.148,Naive,Without_2025,2024
+Egypt,Export_Quantity,Export Quantity,Ton,2026,Base,30252.908,Holt Damped Trend,Selected_Model_With_2025,2025
+Egypt,Export_Quantity,Export Quantity,Ton,2026,High,42057.753,Drift,With_2025,2025
+Egypt,Export_Quantity,Export Quantity,Ton,2027,Low,22546.148,Naive,Without_2025,2024
+Egypt,Export_Quantity,Export Quantity,Ton,2027,Base,32272.478,Holt Damped Trend,Selected_Model_With_2025,2025
+Egypt,Export_Quantity,Export Quantity,Ton,2027,High,44684.134,Drift,With_2025,2025
