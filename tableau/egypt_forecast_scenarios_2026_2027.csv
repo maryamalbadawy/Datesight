@@ -1,0 +1,33 @@
+﻿Country,Target,Metric,Unit,Year_Key,Scenario,Forecast,Model,Scenario_Basis,Training_Through_Year
+Egypt,Export_Value,Export Value,kUSD,2026,Low,105572.314,Naive,Without_2025,2024
+Egypt,Export_Value,Export Value,kUSD,2026,Base,158647.597,Drift,Selected_Model_With_2025,2025
+Egypt,Export_Value,Export Value,kUSD,2026,High,172716.843,Holt Damped Trend,With_2025,2025
+Egypt,Export_Value,Export Value,kUSD,2027,Low,105572.314,Naive,Without_2025,2024
+Egypt,Export_Value,Export Value,kUSD,2027,Base,170373.685,Drift,Selected_Model_With_2025,2025
+Egypt,Export_Value,Export Value,kUSD,2027,High,204099.363,Holt Damped Trend,With_2025,2025
+Egypt,Export_Quantity,Export Quantity,Ton,2026,Low,22546.148,Naive,Without_2025,2024
+Egypt,Export_Quantity,Export Quantity,Ton,2026,Base,30252.908,Holt Damped Trend,Selected_Model_With_2025,2025
+Egypt,Export_Quantity,Export Quantity,Ton,2026,High,42057.753,Drift,With_2025,2025
+Egypt,Export_Quantity,Export Quantity,Ton,2027,Low,22546.148,Naive,Without_2025,2024
+Egypt,Export_Quantity,Export Quantity,Ton,2027,Base,32272.478,Holt Damped Trend,Selected_Model_With_2025,2025
+Egypt,Export_Quantity,Export Quantity,Ton,2027,High,44684.134,Drift,With_2025,2025
+Egypt,Export_Value,Export Value,kUSD,2025,Base,"146,922",,,
+Egypt,Export_Value,Export Value,kUSD,2024,Base,"105,572",,,
+Egypt,Export_Value,Export Value,kUSD,2023,Base,"88,228",,,
+Egypt,Export_Value,Export Value,kUSD,2022,Base,"70,637",,,
+Egypt,Export_Value,Export Value,kUSD,2021,Base,"52,220",,,
+Egypt,Export_Value,Export Value,kUSD,2020,Base,"43,521",,,
+Egypt,Export_Value,Export Value,kUSD,2019,Base,"44,904",,,
+Egypt,Export_Value,Export Value,kUSD,2018,Base,"49,856",,,
+Egypt,Export_Value,Export Value,kUSD,2017,Base,"33,346",,,
+Egypt,Export_Value,Export Value,kUSD,2016,Base,"41,387",,,
+Egypt,Export_Quantity,Export Quantity,Ton,2025,Base,"39,431",,,
+Egypt,Export_Quantity,Export Quantity,Ton,2024,Base,"22,546",,,
+Egypt,Export_Quantity,Export Quantity,Ton,2023,Base,"23,047",,,
+Egypt,Export_Quantity,Export Quantity,Ton,2022,Base,"18,307",,,
+Egypt,Export_Quantity,Export Quantity,Ton,2021,Base,"18,028",,,
+Egypt,Export_Quantity,Export Quantity,Ton,2020,Base,"12,049",,,
+Egypt,Export_Quantity,Export Quantity,Ton,2019,Base,"13,263",,,
+Egypt,Export_Quantity,Export Quantity,Ton,2018,Base,"12,903",,,
+Egypt,Export_Quantity,Export Quantity,Ton,2017,Base,"13,680",,,
+Egypt,Export_Quantity,Export Quantity,Ton,2016,Base,"15,794",,,
